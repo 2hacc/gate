@@ -1,49 +1,46 @@
 # 住宅IP 本地筛选报告
 
-- 生成: `2026-12-05 13:01:29 UTC`
-- 数据源: VPN Gate `106` 台
+- 生成: `2026-12-05 16:05:01 UTC`
+- 数据源: VPN Gate `191` 台
 - **检测发起地: 用户自己家（黑龙江电信 / iStoreOS 青龙容器）**
 
 | 阶段 | 数量 |
 |---|---|
-| 本轮多批抽样并集 | 106 |
-| 有SSTP入口 + 国家白名单 | 49 |
-| 阶段A 本地TCP打得开 | 49 |
-| 阶段B 判定为住宅且国家相符 | 30 |
-| **跨轮台账中的住宅(总池)** | **404** |
-| 阶段C 你家实测连通 | 11 |
+| 本轮多批抽样并集 | 191 |
+| 有SSTP入口 + 国家白名单 | 91 |
+| 阶段A 本地TCP打得开 | 90 |
+| 阶段B 判定为住宅且国家相符 | 60 |
+| **跨轮台账中的住宅(总池)** | **411** |
+| 阶段C 你家实测连通 | 10 |
 | **最终写入清单** | **45** |
 
 ## 清单内容
 
 | 编号 | 目标机器 | 出口IP | 运营商 | 你家实测 | 抽查 |
 |---|---|---|---|---|---|
-| 本地-日本-住宅-13 | `vpn271291179.opengw.net:1846` | 153.179.100.211 | NTT Communications Corpora | 1500ms | - |
-| 本地-日本-住宅-06 | `vpn627911050.opengw.net:1475` | 60.36.27.254 | NTT Communications Corpora | 1916ms | - |
-| 本地-日本-住宅-11 | `vpn587057222.opengw.net:1817` | 133.218.182.132 | Internet Initiative Japan  | 2683ms | - |
-| 本地-日本-住宅-18 | `vpn609012261.opengw.net:1276` | 60.236.15.105 | BIGLOBE Inc. | 2834ms | - |
-| 本地-日本-住宅-20 | `vpn554457656.opengw.net:1794` | 116.70.145.97 | JCOM Co., Ltd. | 2900ms | - |
-| 本地-日本-住宅-10 | `vpn598518825.opengw.net:1464` | 126.200.189.14 | SoftBank Corp. | 3632ms | - |
-| 本地-日本-住宅-05 | `vpn351915749.opengw.net:1817` | 153.172.201.92 | NTT Communications Corpora | 3804ms | - |
-| 本地-日本-住宅-03 | `vpn129214879.opengw.net:1767` | 59.138.218.10 | Kddi Corporation | 3970ms | - |
-| 本地-日本-住宅-19 | `vpn833488767.opengw.net:1412` | 113.148.253.80 | DION (KDDI CORPORATION) | 4108ms | - |
-| 本地-日本-住宅-24 | `vpn540846288.opengw.net:1679` | 36.14.180.163 | Kddi Corporation | 5314ms | - |
-| 本地-日本-住宅-04 | `vpn310534132.opengw.net:1603` | 60.109.167.44 | SoftBank Corp. | 8609ms | - |
+| 本地-日本-住宅-03 | `vpn129214879.opengw.net:1767` | 59.138.218.10 | Kddi Corporation | 1495ms | - |
+| 本地-日本-住宅-24 | `vpn540846288.opengw.net:1679` | 36.14.180.163 | Kddi Corporation | 1878ms | - |
+| 本地-日本-住宅-11 | `vpn587057222.opengw.net:1817` | 133.218.182.132 | Internet Initiative Japan  | 2980ms | - |
+| 本地-日本-住宅-18 | `vpn609012261.opengw.net:1276` | 60.236.15.105 | BIGLOBE Inc. | 3563ms | - |
+| 本地-日本-住宅-05 | `vpn351915749.opengw.net:1817` | 153.172.201.92 | NTT Communications Corpora | 4165ms | - |
+| 本地-日本-住宅-10 | `vpn598518825.opengw.net:1464` | 126.200.189.14 | SoftBank Corp. | 4196ms | - |
+| 本地-日本-住宅-19 | `vpn833488767.opengw.net:1412` | 113.148.253.80 | DION (KDDI CORPORATION) | 4359ms | - |
+| 本地-日本-住宅-06 | `vpn627911050.opengw.net:1475` | 60.36.27.254 | NTT Communications Corpora | 7687ms | - |
+| 本地-日本-住宅-13 | `vpn271291179.opengw.net:1846` | 153.179.100.211 | NTT Communications Corpora | 7714ms | - |
+| 本地-日本-住宅-04 | `vpn310534132.opengw.net:1603` | 60.109.167.44 | SoftBank Corp. | 8603ms | - |
+| 本地-日本-住宅-02 | `vpn450394742.opengw.net:1427` | 153.195.157.58 | NTT Communications Corpora | 不通 | - |
 | 本地-日本-住宅-469 | `vpn257845930.opengw.net:1256` | 115.36.211.48 | Chubu Telecommunications C | 不通 | - |
-| 本地-日本-住宅-12 | `vpn591212595.opengw.net:1480` | 118.155.77.57 | DION (KDDI CORPORATION) | 不通 | - |
-| 本地-日本-住宅-14 | `vpn994870951.opengw.net:1856` | 119.230.62.232 | OPTAGE Inc. | 不通 | - |
+| 本地-日本-住宅-07 | `vpn100470062.opengw.net:1639` | 111.97.232.224 | Kddi Corporation | 不通 | - |
+| 本地-日本-住宅-15 | `vpn778963836.opengw.net:1678` | 119.173.200.77 | JCOM Co., Ltd. | 不通 | - |
+| 本地-日本-住宅-21 | `vpn629557345.opengw.net:1486` | 58.95.141.223 | NTT Communications Corpora | 不通 | - |
 | 本地-日本-住宅-528 | `vpn126961380.opengw.net:1840` | 60.97.32.246 | SoftBank Corp. | 不通 | - |
 | 本地-日本-住宅-435 | `vpn700189518.opengw.net:1843` | 175.129.193.120 | Kddi Corporation | 不通 | - |
 | 本地-日本-住宅-26 | `vpn501671840.opengw.net:1285` | 119.83.242.105 | TOKAI Communications Corpo | 不通 | - |
 | 本地-日本-住宅-34 | `vpn736504438.opengw.net:1834` | 126.103.157.140 | SoftBank Corp. | 不通 | - |
-| 本地-日本-住宅-02 | `vpn450394742.opengw.net:1427` | 153.195.157.58 | NTT Communications Corpora | 不通 | - |
-| 本地-日本-住宅-07 | `vpn100470062.opengw.net:1639` | 111.97.232.224 | Kddi Corporation | 不通 | - |
-| 本地-日本-住宅-15 | `vpn778963836.opengw.net:1678` | 119.173.200.77 | JCOM Co., Ltd. | 不通 | - |
-| 本地-日本-住宅-21 | `vpn629557345.opengw.net:1486` | 58.95.141.223 | NTT Communications Corpora | 不通 | - |
 | 本地-日本-住宅-506 | `vpn154872091.opengw.net:1449` | 126.216.148.248 | SoftBank Corp. | 不通 | - |
 | 本地-日本-住宅-482 | `vpn188345165.opengw.net:1448` | 111.217.31.206 | Sony Network Communication | 不通 | - |
 | 本地-日本-住宅-483 | `vpn479407213.opengw.net:1367` | 36.13.158.166 | Kddi Corporation | 不通 | - |
-| 本地-日本-住宅-405 | `vpn712368643.opengw.net:1502` | 112.69.163.250 | OPTAGE Inc. | 不通 | - |
+| 本地-日本-住宅-405 | `vpn712368643.opengw.net:1502` | 119.228.34.126 | OPTAGE Inc. | 不通 | - |
 | 本地-日本-住宅-358 | `vpn600849538.opengw.net:1258` | 133.202.239.16 | BIGLOBE Inc. | 不通 | - |
 | 本地-日本-住宅-29 | `vpn344602886.opengw.net:1566` | 113.153.88.108 | DION (KDDI CORPORATION) | 不通 | - |
 | 本地-日本-住宅-42 | `vpn777651061.opengw.net:1326` | 118.159.28.138 | DION (KDDI CORPORATION) | 不通 | - |
@@ -63,13 +60,17 @@
 | 本地-日本-住宅-37 | `vpn499425001.opengw.net:1356` | 60.151.222.133 | SoftBank Corp. | 不通 | - |
 | 本地-日本-住宅-08 | `vpn614799280.opengw.net:1414` | 122.145.81.6 | STNet, Incorporated | 不通 | - |
 | 本地-美国-住宅-23 | `vpn993748122.opengw.net:1564` | 67.149.59.86 | WideOpenWest Finance LLC | 不通 | - |
+| 本地-日本-住宅-01 | `vpn339013576.opengw.net:1397` | 153.134.150.194 | NTT Communications Corpora | 未下发 | - |
+| 本地-日本-住宅-09 | `vpn960273320.opengw.net:1571` | 125.196.144.134 | BIGLOBE Inc. | 未下发 | - |
+| 本地-日本-住宅-17 | `vpn567810523.opengw.net:1239` | 60.138.10.206 | SoftBank Corp. | 未下发 | - |
 
 ## 出口抽查（防假住宅回落）
 
-跳过（距上次抽查仅 2.9 小时，10 小时后再抽，一天约 2 次）
+跳过（距上次抽查仅 6.0 小时，10 小时后再抽，一天约 2 次）
 
 ## 被剔除的
 
-- 连续3轮实测不通: 8
+- 连续3轮实测不通: 18
+- 96 小时未再出现在任何批次: 8
 
 _由 gate-local 在本地生成，不经境外机房判断。_
