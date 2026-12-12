@@ -1,40 +1,42 @@
 # 住宅IP 本地筛选报告
 
-- 生成: `2026-12-12 07:01:34 UTC`
-- 数据源: VPN Gate `189` 台
+- 生成: `2026-12-12 10:01:44 UTC`
+- 数据源: VPN Gate `177` 台
 - **检测发起地: 用户自己家（黑龙江电信 / iStoreOS 青龙容器）**
 
 | 阶段 | 数量 |
 |---|---|
-| 本轮多批抽样并集 | 189 |
-| 有SSTP入口 + 国家白名单 | 88 |
-| 阶段A 本地TCP打得开 | 88 |
-| 阶段B 判定为住宅且国家相符 | 56 |
+| 本轮多批抽样并集 | 177 |
+| 有SSTP入口 + 国家白名单 | 70 |
+| 阶段A 本地TCP打得开 | 70 |
+| 阶段B 判定为住宅且国家相符 | 52 |
 | **跨轮台账中的住宅(总池)** | **357** |
-| 阶段C 你家实测连通 | 10 |
+| 阶段C 你家实测连通 | 8 |
 | **最终写入清单** | **45** |
 
 ## 清单内容
 
 | 编号 | 目标机器 | 出口IP | 运营商 | 你家实测 | 抽查 |
 |---|---|---|---|---|---|
-| 本地-日本-住宅-03 | `vpn953025003.opengw.net:1520` | 112.70.195.227 | OPTAGE Inc. | 1957ms | - |
-| 本地-日本-住宅-13 | `vpn271291179.opengw.net:1846` | 153.192.246.48 | NTT Communications Corpora | 2626ms | - |
-| 本地-日本-住宅-06 | `vpn627911050.opengw.net:1475` | 60.36.27.254 | NTT Communications Corpora | 3541ms | - |
-| 本地-日本-住宅-18 | `vpn609012261.opengw.net:1276` | 60.236.15.105 | BIGLOBE Inc. | 4103ms | - |
-| 本地-日本-住宅-10 | `vpn489777271.opengw.net:1687` | 153.227.210.210 | NTT Communications Corpora | 4108ms | - |
-| 本地-日本-住宅-15 | `vpn758610310.opengw.net:1891` | 114.178.90.182 | NTT Communications Corpora | 4137ms | - |
-| 本地-日本-住宅-11 | `vpn560871234.opengw.net:1213` | 223.132.37.223 | Sony Network Communication | 4164ms | - |
-| 本地-日本-住宅-24 | `vpn540846288.opengw.net:1679` | 36.14.180.163 | Kddi Corporation | 4971ms | - |
-| 本地-日本-住宅-17 | `vpn532160734.opengw.net:1327` | 153.176.78.15 | NTT Communications Corpora | 5258ms | - |
-| 本地-日本-住宅-04 | `vpn694032449.opengw.net:1830` | 59.129.182.187 | Kddi Corporation | 5496ms | - |
+| 本地-日本-住宅-03 | `vpn953025003.opengw.net:1520` | 112.70.195.227 | OPTAGE Inc. | 2259ms | OK |
+| 本地-日本-住宅-06 | `vpn627911050.opengw.net:1475` | 60.36.27.254 | NTT Communications Corpora | 3188ms | 抽查失败 URLError |
+| 本地-日本-住宅-04 | `vpn694032449.opengw.net:1830` | 59.129.182.187 | Kddi Corporation | 3767ms | - |
+| 本地-日本-住宅-24 | `vpn540846288.opengw.net:1679` | 36.14.180.163 | Kddi Corporation | 3879ms | - |
+| 本地-日本-住宅-10 | `vpn489777271.opengw.net:1687` | 153.227.210.210 | NTT Communications Corpora | 3917ms | - |
+| 本地-日本-住宅-11 | `vpn560871234.opengw.net:1213` | 223.132.37.223 | Sony Network Communication | 4065ms | - |
+| 本地-日本-住宅-18 | `vpn609012261.opengw.net:1276` | 60.236.15.105 | BIGLOBE Inc. | 4617ms | - |
+| 本地-日本-住宅-13 | `vpn271291179.opengw.net:1846` | 153.192.246.48 | NTT Communications Corpora | 8785ms | - |
 | 本地-日本-住宅-469 | `vpn257845930.opengw.net:1256` | 115.36.211.48 | Chubu Telecommunications C | 不通 | - |
 | 本地-日本-住宅-528 | `vpn126961380.opengw.net:1840` | 60.97.32.246 | SoftBank Corp. | 不通 | - |
 | 本地-日本-住宅-435 | `vpn700189518.opengw.net:1843` | 175.129.193.120 | Kddi Corporation | 不通 | - |
+| 本地-日本-住宅-09 | `vpn632661781.opengw.net:1611` | 126.110.75.168 | SoftBank Corp. | 不通 | - |
 | 本地-日本-住宅-26 | `vpn501671840.opengw.net:1285` | 119.83.242.105 | TOKAI Communications Corpo | 不通 | - |
 | 本地-日本-住宅-34 | `vpn736504438.opengw.net:1834` | 126.103.157.140 | SoftBank Corp. | 不通 | - |
 | 本地-日本-住宅-483 | `vpn479407213.opengw.net:1367` | 36.13.158.166 | Kddi Corporation | 不通 | - |
-| 本地-日本-住宅-09 | `vpn632661781.opengw.net:1611` | 126.110.75.168 | SoftBank Corp. | 不通 | - |
+| 本地-日本-住宅-17 | `vpn532160734.opengw.net:1327` | 153.176.78.15 | NTT Communications Corpora | 不通 | - |
+| 本地-日本-住宅-15 | `vpn758610310.opengw.net:1891` | 114.178.90.182 | NTT Communications Corpora | 不通 | - |
+| 本地-日本-住宅-01 | `vpn617491321.opengw.net:1931` | 114.183.57.62 | NTT Communications Corpora | 不通 | - |
+| 本地-日本-住宅-19 | `vpn161178224.opengw.net:1308` | 60.115.74.141 | SoftBank Corp. | 不通 | - |
 | 本地-日本-住宅-442 | `vpn742036804.opengw.net:1665` | 116.12.0.241 | Community Network Center I | 不通 | - |
 | 本地-日本-住宅-444 | `vpn634109661.opengw.net:1284` | 126.218.26.174 | SoftBank Corp. | 不通 | - |
 | 本地-日本-住宅-488 | `vpn154872091.opengw.net:1449` | 126.216.148.248 | SoftBank Corp. | 不通 | - |
@@ -61,15 +63,14 @@
 | 本地-美国-住宅-05 | `vpn787143056.opengw.net:1603` | 174.85.128.142 | Charter Communications | 不通 | - |
 | 本地-美国-住宅-23 | `vpn199996561.opengw.net:1417` | 192.184.239.25 | Sonic Telecom LLC | 不通 | - |
 | 本地-美国-住宅-12 | `vpn420445663.opengw.net:1570` | 74.101.116.127 | Verizon Business | 不通 | - |
-| 本地-日本-住宅-01 | `vpn617491321.opengw.net:1931` | 114.183.57.62 | NTT Communications Corpora | 未下发 | - |
-| 本地-日本-住宅-19 | `vpn161178224.opengw.net:1308` | 60.115.74.141 | SoftBank Corp. | 未下发 | - |
 
 ## 出口抽查（防假住宅回落）
 
-跳过（距上次抽查仅 9.0 小时，10 小时后再抽，一天约 2 次）
+本地-日本-住宅-03→OK
 
 ## 被剔除的
 
-- 连续3轮实测不通: 32
+- 连续3轮实测不通: 26
+- 96 小时未再出现在任何批次: 8
 
 _由 gate-local 在本地生成，不经境外机房判断。_
