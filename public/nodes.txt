@@ -1,6 +1,9 @@
-saas.sin.fan:443#日本-住宅-01$sstp://vpn:vpn@vpn458309789.opengw.net:1645
-cdn.204910.best:443#日本-住宅-02$sstp://vpn:vpn@vpn292041802.opengw.net:1952
-www.mfyx.cn:443#日本-住宅-03$sstp://vpn:vpn@vpn983406443.opengw.net:1429
-p.etime.vip:443#日本-住宅-04$sstp://vpn:vpn@vpn563806986.opengw.net:1757
-cdn.ctn32.us.kg:443#日本-住宅-05$sstp://vpn:vpn@vpn495475493.opengw.net:1419
-cf.877774.xyz:443#日本-住宅-06$sstp://vpn:vpn@vpn579014654.opengw.net:1411
+saas.sin.fan:443#日本-住宅-01$sstp://vpn:vpn@vpn670095336.opengw.net:1622
+cdn.204910.best:443#日本-住宅-02$sstp://vpn:vpn@vpn847902032.opengw.net:1914
+www.mfyx.cn:443#日本-住宅-03$sstp://vpn:vpn@vpn809753260.opengw.net:1375
+p.etime.vip:443#日本-住宅-04$sstp://vpn:vpn@vpn780698097.opengw.net:1681
+cdn.ctn32.us.kg:443#日本-住宅-05$sstp://vpn:vpn@vpn429795606.opengw.net:1572
+cf.877774.xyz:443#日本-住宅-06$sstp://vpn:vpn@vpn574779427.opengw.net:1346
+spring.io:443#日本-住宅-07$sstp://vpn:vpn@vpn481731763.opengw.net:1248
+cf.nyanya.moe:443#日本-住宅-08$sstp://vpn:vpn@vpn614343992.opengw.net:1270
+www.sloomb.com:443#日本-住宅-09$sstp://vpn:vpn@vpn632661781.opengw.net:1611
